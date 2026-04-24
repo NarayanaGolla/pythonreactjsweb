@@ -9,6 +9,10 @@ function App() {
       .get("/api/data")
       .then((res) => setData(res.data.data))
       .catch((err) => console.error(err));
+
+    //  fetch("/api/data")
+    //     .then(res => res.json())
+    //     .then(result => setData(result.message));
   }, []);
 
   return (
